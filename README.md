@@ -19,3 +19,10 @@ No build step is needed. The existing Bootstrap, DevFolio and VenoBox assets rem
 Climate media: contains modified Copernicus Climate Change Service information
 (2026). Neither the European Commission nor ECMWF is responsible for any use that
 may be made of the information. Boundary representation follows LSIB 2017.
+
+The gallery also includes seven original visualizations by Haris Mushtaq: Pakistan
+population density, Tarbela inflows, basin water availability, Dera Ismail Khan
+temperatures, climate circles, global emissions per capita and the Indus Basin
+Irrigation System. Originals are kept under `assets/img/visualizations/` and open
+at full resolution from each card. Captions and alternative text describe the
+figures; image contents and existing source credits are retained.
