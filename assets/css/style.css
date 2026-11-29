@@ -1374,3 +1374,175 @@ footer .credits {
 footer .credits a {
   color: #fff;
 }
+
+
+/* Rethinking Indus branding and media gallery. */
+:root {
+  --indus-blue: #014e75;
+}
+
+#mainNav .navbar-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: .65rem;
+  color: var(--indus-blue);
+}
+
+.brand-logo {
+  width: 48px;
+  height: auto;
+  flex-shrink: 0;
+  border-radius: .4rem;
+}
+
+#mainNav .navbar-toggler span {
+  background-color: var(--indus-blue);
+}
+
+#mainNav .nav-link:before {
+  background-color: var(--indus-blue);
+}
+
+#about.brand-about {
+  padding: 3.5rem 0;
+  background-color: var(--indus-blue);
+  color: #fff;
+}
+
+#about .divider {
+  max-width: 5rem;
+  border-top: 2px solid rgba(255, 255, 255, .65);
+  margin: 1.25rem auto;
+}
+
+#about p {
+  margin-bottom: 0;
+  line-height: 1.75;
+}
+
+#work .work-img img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #fff;
+}
+
+#work .work-box:hover img {
+  transform: none;
+}
+
+#myModal2 .modal-dialog {
+  max-width: 850px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.gallery-mf {
+  padding-bottom: 1rem;
+  scroll-margin-top: 6rem;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.gallery-stills {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.gallery-card {
+  min-width: 0;
+  margin: 0;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #dfe7eb;
+  border-radius: .5rem;
+  box-shadow: 0 6px 18px rgba(1, 78, 117, .06);
+}
+
+.gallery-video,
+.gallery-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+}
+
+.gallery-video {
+  aspect-ratio: 4 / 3;
+}
+
+.gallery-image {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.gallery-content {
+  padding: 1.25rem;
+}
+
+.gallery-content h3 {
+  font-size: 1.25rem;
+  line-height: 1.4;
+  color: var(--indus-blue);
+}
+
+.gallery-content p {
+  line-height: 1.65;
+}
+
+.gallery-content .gallery-label {
+  margin-bottom: .5rem;
+  font-size: .875rem;
+  font-weight: 600;
+  color: var(--indus-blue);
+}
+
+.gallery-link {
+  display: inline-block;
+  color: var(--indus-blue);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.gallery-link:hover {
+  color: #00364f;
+}
+
+.gallery-note {
+  margin: 1.25rem 0 0;
+  font-size: .875rem;
+  line-height: 1.6;
+}
+
+.gallery-image-link:focus-visible,
+.gallery-link:focus-visible,
+#mainNav a:focus-visible {
+  outline: 3px solid #014e75;
+  outline-offset: 4px;
+}
+
+@media (max-width: 991px) {
+  #mainNav .navbar-brand { font-size: 1.2rem; gap: .5rem; }
+  .brand-logo { width: 40px; }
+  #mainNav .nav-item { padding-left: 0; padding-right: 0; }
+  #mainNav .nav-link { font-size: .875rem; }
+  .gallery-grid { grid-template-columns: 1fr; }
+  .gallery-stills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 575px) {
+  .gallery-stills { grid-template-columns: 1fr; }
+  .gallery-content { padding: 1rem; }
+  #myModal2 .modal-dialog { margin: .5rem; }
+}
+
+#contact .title-left:before {
+  left: 50%;
+  transform: translateX(-50%);
+}
