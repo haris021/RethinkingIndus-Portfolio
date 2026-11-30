@@ -26,3 +26,7 @@ temperatures, climate circles, global emissions per capita and the Indus Basin
 Irrigation System. Originals are kept under `assets/img/visualizations/` and open
 at full resolution from each card. Captions and alternative text describe the
 figures; image contents and existing source credits are retained.
+
+The Team section replaces Contact and presents the four names and portraits
+supplied by Haris: Haris Mushtaq, Taimoor Akhtar, Muhammad Fraz Ismail and Muhammad
+Umar Farooq. Original portraits are stored under `assets/img/team/`.
